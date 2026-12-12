@@ -88,7 +88,9 @@ def wilson_interval(successes: int, n: int, z: float = Z_95) -> tuple[float, flo
     denom = n + z2
     centre = (successes + z2 / 2.0) / denom
     half = (z / denom) * math.sqrt(successes * (n - successes) / n + z2 / 4.0)
-    return max(0.0, centre - half), min(1.0, centre + half)
+    low = 0.0 if successes == 0 else max(0.0, centre - half)
+    high = 1.0 if successes == n else min(1.0, centre + half)
+    return low, high
 
 
 def _validate(p: list[float], y: list[float]) -> None:
