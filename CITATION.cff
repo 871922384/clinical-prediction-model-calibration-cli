@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "clinical-predcal: calibration, decision curve and reclassification analysis for clinical prediction models"
+abstract: "Zero-dependency Python CLI and library for calibration-in-the-large, calibration slope, O/E, Brier score, Spiegelhalter's test, ICI/E50/E90/Emax, Hosmer-Lemeshow, DeLong AUC, decision curve analysis, continuous and categorical NRI, IDI and delta AUC, with deterministic SVG plots and a TRIPOD+AI reporting scaffold."
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+type: software
+authors:
+  - family-names: "Rex"
+    given-names: ""
+repository-code: "https://github.com/871922384/clinical-prediction-model-calibration-cli"
+keywords:
+  - clinical prediction models
+  - model calibration
+  - decision curve analysis
+  - net benefit
+  - NRI
+  - IDI
+  - DeLong
+  - TRIPOD+AI
